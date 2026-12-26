@@ -3,10 +3,15 @@ name: Trigger-All-Workflows
 on:
   workflow_dispatch:
     inputs:
-      ipq60xx_libwrt:
+      ipq60xx_libwrt1:
         description: 运行 IPQ60XX-LibWrt
         required: false
         type: boolean
+        default: false
+      # ipq60xx_libwrt:
+      #   description: 运行 IPQ60XX-LibWrt
+      #   required: false
+      #   type: boolean
       #   default: true
       # ipq807x_libwrt:
       #   description: 运行 IPQ807X-LibWrt
@@ -28,11 +33,11 @@ on:
       #   required: false
       #   type: boolean
       #   default: false
-      build_packages:
-        description: 运行 Build-Packages
-        required: false
-        type: boolean
-        default: true
+      # build_packages:
+      #   description: 运行 Build-Packages
+      #   required: false
+      #   type: boolean
+      #   default: true
   schedule:
     - cron: "0 18 * 12 5"
 
